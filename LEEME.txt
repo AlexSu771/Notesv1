@@ -1,0 +1,2 @@
+NOTAS PRIVADAS v4
+Descomprime y publica todos los archivos juntos en un alojamiento HTTPS de confianza. Abre la URL en Chrome Android y selecciona Instalar aplicación o Añadir a pantalla de inicio. Crea una clave de 4 caracteres. Guarda copias JSON regularmente. La clave corta ofrece protección limitada ante ataques al archivo cifrado. Las copias anteriores conservan su clave original. No se incluye alojamiento web.
